@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>درة الزهور | للمقاولات العامة</title>
+
+<meta name="description" content="مؤسسة درة الزهور للمقاولات العامة والبناء والتشطيبات والترميم.">
+
+<meta name="theme-color" content="#080808">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+background: #080808;
+color: #fff;
+font-family: 'Cairo', sans-serif;
+}
+
+:root {
+--gold: #c9a45c;
+--dark: #080808;
+--gray: #aaa;
+}
+
+header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 22px 8%;
+border-bottom: 1px solid #252525;
+}
+
+.logo {
+display: flex;
+align-items: center;
+gap: 12px;
+}
+
+.flower {
+font-size: 37px;
+color: var(--gold);
+}
+
+.logo h2 {
+font-size: 19px;
+color: var(--gold);
+}
+
+nav {
+display: flex;
+gap: 25px;
+}
+
+nav a {
+color: white;
+text-decoration: none;
+font-size: 14px;
+transition: .3s;
+}
+
+nav a:hover {
+color: var(--gold);
+}
+
+.hero {
+min-height: 680px;
+display: flex;
+align-items: center;
+padding: 80px 10%;
+background:
+linear-gradient(90deg, rgba(0,0,0,.5), #080808 95%),
+url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1800')
+center/cover;
+}
+
+.hero-content {
+max-width: 700px;
+}
+
+.label {
+color: var(--gold);
+letter-spacing: 2px;
+font-size: 14px;
+margin-bottom: 20px;
+}
+
+.hero h1 {
+font-size: clamp(38px, 6vw, 75px);
+line-height: 1.5;
+margin-bottom: 20px;
+}
+
+.hero h1 span {
+color: var(--gold);
+}
+
+.hero p {
+color: #ccc;
+font-size: 17px;
+line-height: 2;
+max-width: 570px;
+}
+
+.button {
+display: inline-block;
+margin-top: 30px;
+padding: 14px 32px;
+background: var(--gold);
+color: #080808;
+text-decoration: none;
+font-weight: 800;
+border-radius: 4px;
+transition: .3s;
+}
+
+.button:hover {
+background: #fff;
+transform: translateY(-3px);
+}
+
+section {
+padding: 90px 10%;
+}
+
+.section-title {
+text-align: center;
+margin-bottom: 55px;
+}
+
+.section-title span {
+color: var(--gold);
+font-size: 14px;
+}
+
+.section-title h2 {
+font-size: 35px;
+margin-top: 12px;
+}
+
+.about {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 55px;
+align-items: center;
+}
+
+.about img {
+width: 100%;
+height: 400px;
+object-fit: cover;
+border-radius: 5px;
+}
+
+.about h2 {
+font-size: 35px;
+margin-bottom: 20px;
+}
+
+.about h2 span {
+color: var(--gold);
+}
+
+.about p {
+color: #aaa;
+line-height: 2.2;
+}
+
+.services {
+background: #111;
+}
+
+.cards {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 22px;
+}
+
+.card {
+padding: 35px 25px;
+background: #191919;
+border: 1px solid #292929;
+transition: .3s;
+}
+
+.card:hover {
+border-color: var(--gold);
+transform: translateY(-7px);
+}
+
+.card .icon {
+font-size: 35px;
+margin-bottom: 20px;
+}
+
+.card h3 {
+color: var(--gold);
+margin-bottom: 12px;
+}
+
+.card p {
+color: #aaa;
+line-height: 2;
+font-size: 14px;
+}
+
+.projects {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 20px;
+}
+
+.project {
+height: 260px;
+overflow: hidden;
+position: relative;
+}
+
+.project img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+transition: .5s;
+}
+
+.project:hover img {
+transform: scale(1.08);
+}
+
+.project h3 {
+position: absolute;
+bottom: 0;
+right: 0;
+left: 0;
+padding: 20px;
+background: linear-gradient(transparent, #000);
+}
+
+.contact {
+background: #111;
+text-align: center;
+}
+
+.contact h2 {
+font-size: 35px;
+margin-bottom: 15px;
+}
+
+.contact p {
+color: #aaa;
+line-height: 2;
+}
+
+footer {
+padding: 35px 10%;
+text-align: center;
+border-top: 1px solid #252525;
+color: #999;
+}
+
+footer span {
+color: var(--gold);
+}
+
+@media(max-width: 750px) {
+header {
+flex-direction: column;
+gap: 18px;
+}
+
+nav {
+gap: 13px;
+flex-wrap: wrap;
+justify-content: center;
+}
+
+nav a {
+font-size: 12px;
+}
+
+.hero {
+min-height: 570px;
+padding: 65px 7%;
+}
+
+section {
+padding: 65px 7%;
+}
+
+.about {
+grid-template-columns: 1fr;
+}
+
+.about img {
+height: 280px;
+}
+
+.cards {
+grid-template-columns: 1fr;
+}
+
+.projects {
+grid-template-columns: 1fr;
+}
+
+.section-title h2 {
+font-size: 28px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">
+<div class="flower">✿</div>
+<h2>درة الزهور</h2>
+</div>
+
+<nav>
+<a href="#home">الرئيسية</a>
+<a href="#about">من نحن</a>
+<a href="#services">خدماتنا</a>
+<a href="#projects">أعمالنا</a>
+<a href="#contact">تواصل معنا</a>
+</nav>
+</header>
+
+<main>
+
+<div class="hero" id="home">
+<div class="hero-content">
+<div class="label">DURRAT ALZUHUR CONTRACTING</div>
+
+<h1>
+نبني المستقبل<br>
+بلمسات <span>من الإبداع</span>
+</h1>
+
+<p>
+مؤسسة درة الزهور للمقاولات العامة،
+حيث تلتقي جودة التنفيذ مع جمال التصميم
+والاهتمام بأدق التفاصيل.
+</p>
+
+<a href="#contact" class="button">تواصل معنا</a>
+</div>
+</div>
+
+<section id="about">
+<div class="about">
+
+<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1000" alt="تصميم معماري">
+
+<div>
+<div class="label">من نحن</div>
+<h2>رؤيتنا في البناء <span>تبدأ من التفاصيل</span></h2>
+
+<p>
+في مؤسسة درة الزهور للمقاولات،
+نسعى إلى تقديم أعمال مقاولات
+وتنفيذ مشاريع تجمع بين الجودة
+والاحترافية والاهتمام بالتفاصيل.
+</p>
+
+<a href="#services" class="button">اكتشف خدماتنا</a>
+</div>
+
+</div>
+</section>
+
+<section class="services" id="services">
+
+<div class="section-title">
+<span>ماذا نقدم؟</span>
+<h2>خدماتنا</h2>
+</div>
+
+<div class="cards">
+
+<div class="card">
+<div class="icon">🏗️</div>
+<h3>المقاولات العامة</h3>
+<p>أعمال البناء والتنفيذ وفق متطلبات المشروع.</p>
+</div>
+
+<div class="card">
+<div class="icon">🏠</div>
+<h3>التشطيبات</h3>
+<p>تنفيذ التشطيبات الداخلية والخارجية.</p>
+</div>
+
+<div class="card">
+<div class="icon">📐</div>
+<h3>التصميم المعماري</h3>
+<p>أفكار معمارية وتصاميم للمساحات والمباني.</p>
+</div>
+
+<div class="card">
+<div class="icon">🔨</div>
+<h3>الترميم</h3>
+<p>أعمال تجديد وصيانة المباني.</p>
+</div>
+
+<div class="card">
+<div class="icon">🏢</div>
+<h3>بناء المباني</h3>
+<p>أعمال البناء للمشاريع السكنية والتجارية.</p>
+</div>
+
+<div class="card">
+<div class="icon">✨</div>
+<h3>الديكورات</h3>
+<p>حلول جمالية للمساحات الداخلية.</p>
+</div>
+
+</div>
+</section>
+
+<section id="projects">
+
+<div class="section-title">
+<span>أعمالنا</span>
+<h2>عالم من الإبداع المعماري</h2>
+</div>
+
+<div class="projects">
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800" alt="تصميم فيلا">
+<h3>التصميم السكني</h3>
+</div>
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=800" alt="تصميم معماري">
+<h3>التصميم المعماري</h3>
+</div>
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=800" alt="التصميم الداخلي">
+<h3>التصميم الداخلي</h3>
+</div>
+
+</div>
+</section>
+
+<section class="contact" id="contact">
+
+<div class="label">نحن هنا لخدمتك</div>
+
+<h2>لنبنِ شيئاً مميزاً معاً</h2>
+
+<p>
+تواصل مع مؤسسة درة الزهور للمقاولات
+للاستفسار عن خدماتنا وطلب عرض سعر.
+</p>
+
+<a href="https://wa.me/" class="button">تواصل عبر واتساب</a>
+
+</section>
+
+</main>
+
+<footer>
+© 2026 مؤسسة <span>درة الزهور للمقاولات</span> — جميع الحقوق محفوظة
+</footer>
+
+</body>
+</html>
